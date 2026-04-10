@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dhwwyy6ruhucc"]
+
+[ext_resource type="Texture2D" uid="uid://d4kum8qlua6u6" path="res://assets/base.png" id="1_014kd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hbghi"]
+size = Vector2(336, 105)
+
+[node name="Level 1" type="Node2D" unique_id=648365922]
+
+[node name="Plataforma" type="StaticBody2D" parent="." unique_id=1289716151]
+position = Vector2(-358.99997, 447)
+scale = Vector2(4.1695366, 1.0181248)
+metadata/_edit_group_ = true
+
+[node name="Base" type="Sprite2D" parent="Plataforma" unique_id=188287494]
+position = Vector2(230.5, 181.5)
+scale = Vector2(1.0029762, 0.9732142)
+texture = ExtResource("1_014kd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plataforma" unique_id=933931899]
+position = Vector2(231, 182.5)
+shape = SubResource("RectangleShape2D_hbghi")
+
+[node name="Plataforma2" type="StaticBody2D" parent="." unique_id=1501053976]
+position = Vector2(228.00002, 448)
+scale = Vector2(0.8657851, 0.5519279)
+metadata/_edit_group_ = true
+
+[node name="Base" type="Sprite2D" parent="Plataforma2" unique_id=1275408253]
+position = Vector2(230.5, 181.5)
+scale = Vector2(1.0029762, 0.9732142)
+texture = ExtResource("1_014kd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plataforma2" unique_id=1185986900]
+position = Vector2(231, 182.5)
+shape = SubResource("RectangleShape2D_hbghi")
+
+[node name="Plataforma3" type="StaticBody2D" parent="." unique_id=584421729]
+position = Vector2(538, 367)
+scale = Vector2(1.0035032, 0.703207)
+metadata/_edit_group_ = true
+
+[node name="Base" type="Sprite2D" parent="Plataforma3" unique_id=1316896649]
+position = Vector2(230.5, 181.5)
+scale = Vector2(1.0029762, 0.9732142)
+texture = ExtResource("1_014kd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plataforma3" unique_id=1815680662]
+position = Vector2(231, 182.5)
+shape = SubResource("RectangleShape2D_hbghi")
+
+[node name="Plataforma4" type="StaticBody2D" parent="." unique_id=626230990]
+position = Vector2(900, 311)
+scale = Vector2(1.0035032, 0.703207)
+metadata/_edit_group_ = true
+
+[node name="Base" type="Sprite2D" parent="Plataforma4" unique_id=122890063]
+position = Vector2(230.5, 181.5)
+scale = Vector2(1.0029762, 0.9732142)
+texture = ExtResource("1_014kd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plataforma4" unique_id=372339102]
+position = Vector2(231, 182.5)
+shape = SubResource("RectangleShape2D_hbghi")
