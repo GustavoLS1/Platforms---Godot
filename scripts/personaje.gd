@@ -7,14 +7,16 @@ const JUMP_VELOCITY = -400.0
 @onready var anim = $AnimatedSprite2D
 
 func _process(delta):
-	if velocity.x < 0:
+	if velocity.x < 0 and is_on_floor():
 		anim.flip_h = true
 		anim.play("walk")
-	if velocity.x > 0:
+	if velocity.x > 0 and is_on_floor():
 		anim.flip_h = false
 		anim.play("walk")
 	if velocity.x == 0:
 		anim.play("idle")
+	if not is_on_floor():
+		anim.play("jump")
 	
 		
 
