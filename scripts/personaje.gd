@@ -4,6 +4,19 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
+@onready var anim = $AnimatedSprite2D
+
+func _process(delta):
+	if velocity.x < 0:
+		anim.flip_h = true
+		anim.play("walk")
+	if velocity.x > 0:
+		anim.flip_h = false
+		anim.play("walk")
+	if velocity.x == 0:
+		anim.play("idle")
+	
+		
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.

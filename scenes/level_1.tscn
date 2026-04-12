@@ -1,14 +1,105 @@
 [gd_scene format=3 uid="uid://dhwwyy6ruhucc"]
 
 [ext_resource type="Texture2D" uid="uid://d4kum8qlua6u6" path="res://assets/base.png" id="1_014kd"]
-[ext_resource type="Texture2D" uid="uid://bx51pp2ocer4l" path="res://icon.svg" id="2_bswci"]
 [ext_resource type="Script" uid="uid://d3mca7fve0q22" path="res://scripts/personaje.gd" id="2_rus8k"]
+[ext_resource type="Texture2D" uid="uid://j4a2t5xx6o40" path="res://assets/idle.png" id="3_rus8k"]
+[ext_resource type="Texture2D" uid="uid://dm2tsvpfv8qdw" path="res://assets/walk.png" id="4_5xbjy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hbghi"]
 size = Vector2(336, 105)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rus8k"]
-size = Vector2(39.88726, 20.853722)
+size = Vector2(19.591255, 15.686251)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xbjy"]
+atlas = ExtResource("3_rus8k")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nkto"]
+atlas = ExtResource("3_rus8k")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcfvj"]
+atlas = ExtResource("3_rus8k")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pa8r4"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15mv3"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3sih"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2y5yt"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2os1m"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_go7sj"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gny6"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2aecg"]
+atlas = ExtResource("4_5xbjy")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pa8r4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5xbjy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nkto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fcfvj")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pa8r4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15mv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3sih")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2y5yt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2os1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_go7sj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gny6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2aecg")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
 
 [node name="Level 1" type="Node2D" unique_id=648365922]
 
@@ -73,13 +164,15 @@ scale = Vector2(1.0280647, 0.99028563)
 script = ExtResource("2_rus8k")
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Personaje" unique_id=1240829400]
-position = Vector2(101, 473)
-scale = Vector2(0.76000094, 0.76000094)
-texture = ExtResource("2_bswci")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Personaje" unique_id=1873474086]
-position = Vector2(101.5, 473)
+position = Vector2(101.64734, 484.20386)
 rotation = -3.1415925
 scale = Vector2(2.5321367, -4.6994)
 shape = SubResource("RectangleShape2D_rus8k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Personaje" unique_id=441230258]
+texture_filter = 1
+position = Vector2(101.16095, 455.42416)
+scale = Vector2(1, 1.0000002)
+sprite_frames = SubResource("SpriteFrames_pa8r4")
+animation = &"walk"
